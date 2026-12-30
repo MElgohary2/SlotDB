@@ -47,4 +47,4 @@ SlotDB is an all-in-one SaaS platform built for digital game store owners and th
 
 Interested in using SlotDB or want to see a demo?
 - **Email:** [support@slotdb.app](mailto:support@slotdb.app)
-- **GitHub:** [@melgoahry2](https://github.com/melgoahry2)
+- **GitHub:** [@MElgohary2](https://github.com/MElgohary2)
