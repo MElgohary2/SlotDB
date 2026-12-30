@@ -1,62 +1,50 @@
 # SlotDB
 
-> **Note:** This is a public showcase repository for **SlotDB**. The production source code is kept in a private repository. *SlotDB is an independent management tool and is not affiliated with or endorsed by Sony Interactive Entertainment or PlayStation.*
+**Run your digital PlayStation game and PS Plus store from one clean dashboard — no spreadsheets, no guesswork.**
 
-An all-in-one SaaS dashboard for managing digital PlayStation game and PS Plus stores — built to replace messy spreadsheets with structured inventory tracking, slot pricing, sales history, granular team permissions, and automated Telegram payment approvals.
+SlotDB is an all-in-one SaaS platform built for digital game store owners and their teams to organize accounts, price every PS4/PS5 slot, track sales and warranties, control staff access, and stay on top of profits.
 
----
-
-## Key Features
-
-- **Multi-Tenant Store Dashboard:** Dedicated owner workspaces with separate **Profile & Security** and **Store Settings** management.
-- **Games & PS Plus Catalog:** 3-column × 2-row slot pricing grid covering **PS5** (`Primary`, `Secondary`, `Full`) and **PS4** (`Primary`, `Secondary`, `Full`), plus optional per-slot **Cost Price (EGP)** tracking.
-- **Master Vault & Inventory:** Organize digital game and subscription accounts in one place with controlled credential visibility.
-- **Sales History & Warranty Tracking:** Dedicated `Order #` column, customer records, expiry tracking, and quick **Undo / Swap** actions.
-- **Granular Admin Permissions (RBAC):** Store owners control exactly what each admin can do (add/edit/delete accounts, view passwords, manage catalog & pricing, undo/swap sales, view financials, and manage staff), enforced on both the UI and backend.
-- **Detailed Audit Logs:** Tracks sensitive actions (like `ADDED ACCOUNT` and `VIEWED PASSWORD`) with order numbers, item names, slots, and account details.
-- **Billing & Telegram Bot Approvals:** Connects the Platform Admin panel to a **Telegram Bot Webhook** via Supabase Edge Functions so subscription payments can be approved or rejected straight from Telegram.
+> *Note: This is a public showcase repository for SlotDB. The source code is kept private. SlotDB is an independent management tool and is not affiliated with or endorsed by Sony Interactive Entertainment or PlayStation.*
 
 ---
 
-## Architecture Overview
+## What You Can Do with SlotDB
 
-```text
-Store Dashboard / Platform Admin
-        │
-        ▼
-Supabase (PostgreSQL + Auth + RLS + PostgREST)
-        │
-        ▼
-Supabase Edge Functions (telegram-webhook)
-        │
-        ▼
-Telegram Bot API  ◄──►  Approve / Reject Callbacks
-```
+### Manage Your Inventory & Master Vault
+- Keep all your game and PS Plus accounts organized in one searchable vault.
+- Protect sensitive credentials with controlled password visibility so staff only see what they need.
 
----
+### Price Every Slot in Seconds
+- Set prices across a clean **PS5** and **PS4** grid (`Primary`, `Secondary`, and `Full`) for both games and PS Plus plans.
+- Track optional **Cost Prices (EGP)** per slot so you always know your real margins and net profit.
 
-## Tech Stack
+### Track Sales, Orders & Warranties
+- Log every order with its own dedicated `Order #`, customer details, and slot type.
+- Easily handle changes with built-in **Undo** and **Swap** actions when customers upgrade or need a replacement.
 
-- **Backend & Database:** Supabase, PostgreSQL, PostgREST, Row Level Security (RLS)
-- **Automation & Webhooks:** Supabase Edge Functions (Deno / TypeScript), Telegram Bot API
-- **Frontend:** TypeScript, React, modern dark-mode UI
+### Control Your Team with Granular Permissions
+- Give each admin custom access tailored to their role — choose exactly who can add, edit, or delete accounts, view passwords, update prices, undo sales, or view financial reports.
+- Keep your **Profile & Security** completely separate from your **Store Settings**.
+
+### Stay Accountable with Full Audit Logs
+- See a clear timeline of every important action across your store — including account additions and credential views — tied directly to the order number, item, slot, and staff member.
 
 ---
 
 ## Screenshots
 
-| Catalog & Pricing | Sales History |
+| Store Dashboard | Catalog & Pricing |
 | :---: | :---: |
-| ![Catalog](screenshots/02-catalog-pricing.png) | ![Sales History](screenshots/03-sales-history.png) |
+| ![Dashboard](screenshots/01-dashboard-overview.png) | ![Catalog](screenshots/02-catalog-pricing.png) |
 
-| Audit Logs | Telegram Payment Approval |
+| Sales History | Audit Logs |
 | :---: | :---: |
-| ![Audit Logs](screenshots/04-audit-logs.png) | ![Telegram Bot](screenshots/05-telegram-approval.png) |
+| ![Sales History](screenshots/03-sales-history.png) | ![Audit Logs](screenshots/04-audit-logs.png) |
 
 ---
 
-## Contact
+## Get in Touch
 
-Interested in a demo or have questions about SlotDB?
-- **Email:** `support@slotdb.app`
-- **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+Interested in using SlotDB or want to see a demo?
+- **Email:** [support@slotdb.app](mailto:support@slotdb.app)
+- **GitHub:** [@melgoahry2](https://github.com/melgoahry2)
